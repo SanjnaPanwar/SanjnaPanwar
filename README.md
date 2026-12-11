@@ -1,5 +1,38 @@
 # 💫 About Me:
-## 👋 About Me<br><br>Hi, I'm **Sanjna Panwar**, a Backend Developer with a strong interest in DevOps, Cloud Infrastructure, and building scalable, reliable applications.<br><br>I enjoy designing and developing backend systems, working with databases, building RESTful APIs, automating deployments, and managing cloud infrastructure. I also enjoy exploring new technologies and finding ways to improve development workflows through automation and AI.<br><br>### 💻 What I Work With<br><br>- **Backend Development:** Node.js, TypeScript, JavaScript, Fastify, Hapi.js, Strapi<br>- **Databases:** PostgreSQL, MySQL, MongoDB, Knex.js, Drizzle ORM, Sequelize<br>- **Cloud & DevOps:** AWS (EC2, S3, RDS, Route 53, SES, Amplify), Docker, Nginx, PM2<br>- **CI/CD & Automation:** GitHub Actions, deployment automation, server management<br>- **Frontend:** React.js, Material UI, Vite<br>- **API Development:** REST APIs, Swagger, API integrations<br>- **Version Control:** Git & GitHub<br><br>### 🚀 What I'm Interested In<br><br>- Building scalable and maintainable backend architectures.<br>- Cloud infrastructure, AWS services, and DevOps practices.<br>- CI/CD pipelines and deployment automation.<br>- Database design, optimization, and performance.<br>- Exploring AI-powered development tools and LLMs.<br>- Learning Machine Learning and intelligent automation.<br><br>### 🌱 Currently Learning<br>- Advanced DevOps practices and cloud architecture.<br>- Docker, CI/CD, and infrastructure automation.<br>- AI-assisted software development.<br>- Machine Learning and LLM technologies.<br><br>### 💡 My Approach<br><br>I believe in writing clean, maintainable code, understanding problems before solving them, collaborating with teams, and continuously learning.<br><br>**Build • Automate • Deploy • Improve** 🚀
+Hi, I'm **Sanjna Panwar**, a Backend Developer with a strong interest in DevOps, Cloud Infrastructure, and building scalable, reliable applications.
+
+I enjoy designing and developing backend systems, working with databases, building RESTful APIs, automating deployments, and managing cloud infrastructure. I also enjoy exploring new technologies and finding ways to improve development workflows through automation and AI.
+
+### 💻 What I Work With
+
+- **Backend Development:** Node.js, TypeScript, JavaScript, Fastify, Hapi.js, Strapi
+- **Databases:** PostgreSQL, MySQL, MongoDB, Knex.js, Drizzle ORM, Sequelize
+- **Cloud & DevOps:** AWS (EC2, S3, RDS, Route 53, SES, Amplify), Docker, Nginx, PM2
+- **CI/CD & Automation:** GitHub Actions, deployment automation, server management
+- **Frontend:** React.js, Material UI, Vite
+- **API Development:** REST APIs, Swagger, API integrations
+- **Version Control:** Git & GitHub
+
+### 🚀 What I'm Interested In
+
+- Building scalable and maintainable backend architectures.
+- Cloud infrastructure, AWS services, and DevOps practices.
+- CI/CD pipelines and deployment automation.
+- Database design, optimization, and performance.
+- Exploring AI-powered development tools and LLMs.
+- Learning Machine Learning and intelligent automation.
+
+### 🌱 Currently Learning
+- Advanced DevOps practices and cloud architecture.
+- Docker, CI/CD, and infrastructure automation.
+- AI-assisted software development.
+- Machine Learning and LLM technologies.
+
+### 💡 My Approach
+
+I believe in writing clean, maintainable code, understanding problems before solving them, collaborating with teams, and continuously learning.
+
+**Build • Automate • Deploy • Improve** 🚀
 
 
 ## 🌐 Socials:
